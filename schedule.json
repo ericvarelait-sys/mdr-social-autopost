@@ -1,368 +1,731 @@
 {
-    "fb_page_id":  "108748417283325",
-    "ig_user_id":  "17841427135524717",
-    "media_base_url":  "https://ericvarelait-sys.github.io/mdr-social-autopost/",
-    "items":  [
-                  {
-                      "id":  "M01",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-11-19T20:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M01-19-11-biodep-costa/01-portada.jpg",
-                                     "media/posts/M01-19-11-biodep-costa/02-arena-y-napa.jpg",
-                                     "media/posts/M01-19-11-biodep-costa/03-comparativa-directa.jpg",
-                                     "media/posts/M01-19-11-biodep-costa/04-tratamiento-local.jpg",
-                                     "media/posts/M01-19-11-biodep-costa/05-ventajas-lote-costero.jpg",
-                                     "media/posts/M01-19-11-biodep-costa/06-cierre-cta.jpg"
-                                 ],
-                      "caption":  "Si tenés o estás construyendo tu casa cerca del mar, el saneamiento no se resuelve con un pozo ciego. 🌊🏖️\n\nEn terrenos costeros, entre médanos y napas altas, la arena no filtra: deja pasar el líquido crudo directo hacia abajo. Un pozo tradicional o un biodigestor básico apenas retienen sólidos y siguen volcando efluente sin desinfectar al suelo.\n\nCon un sistema BIODEP PLUS 2.0 tratás el efluente de forma local, adentro del equipo y en 4 etapas controladas:\n\n1️⃣ Pretratamiento anaeróbico\n2️⃣ Aireación biológica (sin gases ni olores)\n3️⃣ Sedimentación y recirculación\n4️⃣ Desinfección final con ozono (sin cloro ni químicos)\n\n¿Qué diferencia concreta hace en una casa de playa?\n✅ Cero olores en verano, incluso con casa llena o huéspedes.\n✅ Sin depender del camión atmosférico en enero.\n✅ Equipo autoportante en PRFV con más de 50 años de vida útil.\n✅ Instalación adaptable a napa alta (enterrado, semienterrado o a nivel).\n✅ Agua tratada y desinfectada, reutilizable para riego por goteo o lecho nitrificante.\n\nComo ingeniera civil y representante oficial de Biodep Argentina, estudiamos tu lote, la profundidad de la napa y la cantidad real de personas en temporada para dimensionar e instalar el equipo exacto.\n\n📲 Contanos en qué localidad está tu lote, cuántas personas usan la casa y si ya está construida o en proyecto. Te decimos qué BIODEP PLUS 2.0 corresponde. Escribinos por DM o al WhatsApp en la bio.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #CasasEnLaCosta #ConstrucciónEnLaCosta #Pinamar #Cariló #CostaEsmeralda #MarDeLasPampas #VillaGesell #SaneamientoSustentable #SinCloacas #TratamientoDeEfluentes #IngenieríaAmbiental"
-                  },
-                  {
-                      "id":  "H01",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-11-20T18:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H01-20-11-costa-pozo/H01-20-11-costa-pozo.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M02",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-11-21T11:00:00-03:00",
-                      "images":  [
-                                     "media/posts/M02-21-11-ing-civil/01-portada.jpg",
-                                     "media/posts/M02-21-11-ing-civil/02-servicios-ingenieria.jpg",
-                                     "media/posts/M02-21-11-ing-civil/03-por-que-con-ingeniera.jpg",
-                                     "media/posts/M02-21-11-ing-civil/04-trayectoria-real.jpg",
-                                     "media/posts/M02-21-11-ing-civil/05-como-trabajamos.jpg",
-                                     "media/posts/M02-21-11-ing-civil/06-cierre-cta.jpg"
-                                 ],
-                      "caption":  "Tu casa empieza mucho antes del primer ladrillo. 📐🏗️\n\nConstruir o ampliar sin un proyecto técnico y un cómputo real detrás es la forma más rápida de gastar de más, frenar la obra a mitad de camino o arrastrar fallas estructurales.\n\nComo ingeniera civil (UNCPBA 2005) con más de 15 años en obra —desde viviendas familiares hasta licitaciones públicas y coordinación edilicia en el Hospital Ramón Santamarina—, trabajamos cada proyecto de principio a fin:\n\n🔹 Proyecto y legajo técnico completo (planos, estructura e instalaciones).\n🔹 Cómputo de materiales y presupuesto realista antes de empezar.\n🔹 Dirección y ejecución de obra en terreno, por administración o contrato.\n🔹 Redes de infraestructura, movimiento de suelos y gestiones técnicas.\n\nUna sola responsable técnica que piensa el proyecto, dirige la obra y la firma hasta la entrega final.\n\n📲 ¿Tenés un proyecto de vivienda, ampliación u obra civil en carpeta? Contanos qué querés hacer, en qué localidad está el terreno y en qué etapa estás. Te asesoramos desde la primera charla antes de que gastes de más. Escribinos por DM o al WhatsApp en la bio.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ProyectoYDirecciónDeObra #ConstrucciónDeViviendas #ObraCivil #ArquitecturaEIngeniería #Tandil #DirecciónDeObra #Construcción #PlanosYPresupuesto #ViviendaFamiliar #IngenieraCivil"
-                  },
-                  {
-                      "id":  "H02",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-11-22T20:00:00-03:00",
-                      "images":  [
-                                     "media/stories/H02-22-11-ing-civil-obra/H02-22-11-ing-civil-obra.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M03",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Tandil",
-                      "scheduled_at":  "2026-11-23T12:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M03-23-11-biodep-tandil/01-portada.jpg",
-                                     "media/posts/M03-23-11-biodep-tandil/02-suelo-tandil.jpg",
-                                     "media/posts/M03-23-11-biodep-tandil/03-como-lo-resuelve.jpg",
-                                     "media/posts/M03-23-11-biodep-tandil/04-riego-y-ahorro.jpg",
-                                     "media/posts/M03-23-11-biodep-tandil/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "¿Tenés casa o cabaña en Tandil y el pozo ciego se llena cada vez más seguido? ⛰️🏡\n\nEn las sierras y gran parte de la zona, el suelo es piedra o arcilla pesada: no absorbe nada. Cuando la casa se usa todos los días —o cuando llegan visitas—, el pozo se satura, aparece el olor y el camión atmosférico vuelve a pasar la factura.\n\nUn BIODEP PLUS 2.0 no depende de que la tierra absorba efluente crudo:\n1️⃣ Pretratamiento anaeróbico de sólidos\n2️⃣ Aireación biológica continua (cero olor)\n3️⃣ Sedimentación y recirculación\n4️⃣ Desinfección con ozono, sin cloro ni químicos\n\nEl líquido sale tratado y limpio, listo para reutilizar en riego por goteo o infiltrar controlado en lecho nitrificante, olvidándote del camión atmosférico en plena temporada.\n\nComo ingeniera civil y representante oficial de Biodep Argentina en Tandil y la zona, estudiamos tu terreno, diseñamos el sistema completo y dirigimos la obra con firma profesional.\n\n📲 Contanos en qué barrio o zona de Tandil estás, cuántas personas usan la casa y si ya está construida. Te decimos qué BIODEP PLUS 2.0 corresponde. Escribinos por mensaje o al WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Tandil #SierrasDeTandil #SinCloacas #PozoCiego #SaneamientoAmbiental #TratamientoDeEfluentes #CabañasEnTandil #IngenieríaCivil"
-                  },
-                  {
-                      "id":  "H03",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Tandil",
-                      "scheduled_at":  "2026-11-24T18:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H03-24-11-tandil-piedra/H03-24-11-tandil-piedra.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M04",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-11-25T18:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M04-25-11-biodep-costa-hoteles/01-portada.jpg",
-                                     "media/posts/M04-25-11-biodep-costa-hoteles/02-riesgo-temporada.jpg",
-                                     "media/posts/M04-25-11-biodep-costa-hoteles/03-dimensionamiento.jpg",
-                                     "media/posts/M04-25-11-biodep-costa-hoteles/04-ventajas-hoteleria.jpg",
-                                     "media/posts/M04-25-11-biodep-costa-hoteles/05-cobertura.jpg",
-                                     "media/posts/M04-25-11-biodep-costa-hoteles/06-cierre-cta.jpg"
-                                 ],
-                      "caption":  "¿Tenés hotel, hostería o complejo de cabañas en la costa? El sistema cloacal no puede fallar con ocupación al 100%. 🏨🌊\n\nEn temporada alta, un pozo saturado o con olor arruina la estadía de tus huéspedes y genera reseñas imposibles de borrar. Y conseguir camión atmosférico en enero en calles de arena nunca es simple ni barato.\n\nCon la línea BIODEP PLUS 2.0 y plantas modulares dimensionadas por ingeniería:\n✅ Cero olores en habitaciones, decks y parques (proceso cerrado y aireado).\n✅ Funcionamiento continuo pensado para picos reales de huéspedes.\n✅ Agua tratada y desinfectada con ozono, aprovechable para mantener verde el parque de tu complejo.\n✅ Proyecto, dimensionamiento, instalación y firma profesional de principio a fin.\n\nTrabajamos en toda la Costa Atlántica de la Provincia de Buenos Aires: Pinamar, Cariló, Villa Gesell, Mar de las Pampas, Mar Azul, Costa Esmeralda, Miramar, Necochea y Partido de la Costa.\n\n📲 Contanos cuántas cabañas o plazas tiene tu complejo y en qué localidad está. Te armamos el dimensionamiento exacto. Escribinos por mensaje o al WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #HotelesEnLaCosta #ComplejoDeCabañas #VillaGesell #Pinamar #MarDeLasPampas #TurismoSustentable #CostaAtlántica #SaneamientoComercial"
-                  },
-                  {
-                      "id":  "H04",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-11-26T12:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H04-26-11-costa-cabanas/H04-26-11-costa-cabanas.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "H05",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Tandil",
-                      "scheduled_at":  "2026-11-27T19:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H05-27-11-tandil-obras/H05-27-11-tandil-obras.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M05",
-                      "type":  "post",
-                      "formato":  "placa",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-11-28T10:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M05-28-11-ing-civil-errores/01-placa.jpg"
-                                 ],
-                      "caption":  "Arrancar una obra sin legajo técnico ni cómputo previo casi siempre sale más caro que proyectar bien desde el día uno. 📐⚠️\n\nEstos 3 errores son los que más vemos cuando alguien empieza a construir o ampliar sin dirección de ingeniería:\n\n1️⃣ Construir sin cómputo real de materiales: se compra de más o falta material crítico en plena etapa de obra.\n2️⃣ Improvisar fundaciones e instalaciones en terreno: arreglar humedad, desagües o fisuras con la casa terminada cuesta el triple.\n3️⃣ No tener una dirección técnica única: gremios sin coordinación, cambios sobre la marcha y plazos que se duplican.\n\nEn Marta de Rico Ingeniería proyectamos, calculamos y dirigimos viviendas y obras civiles en Tandil y la zona con presupuesto claro antes del primer ladrillo.\n\n📲 ¿Tenés un proyecto o ampliación en carpeta? Contanos qué querés construir y en qué localidad está el lote. Escribinos por mensaje o al WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ConstrucciónTandil #DirecciónDeObra #ProyectoDeVivienda #ObraCivil #Tandil #PresupuestoDeObra"
-                  },
-                  {
-                      "id":  "H06",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP PLUS 2.0",
-                      "scheduled_at":  "2026-11-29T20:00:00-03:00",
-                      "images":  [
-                                     "media/stories/H06-29-11-4-etapas/H06-29-11-4-etapas.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M06",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Tandil",
-                      "scheduled_at":  "2026-11-30T20:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M06-30-11-biodep-tandil-obras/01-portada.jpg",
-                                     "media/posts/M06-30-11-biodep-tandil-obras/02-lafken-y-cascada.jpg",
-                                     "media/posts/M06-30-11-biodep-tandil-obras/03-tacum-y-posada.jpg",
-                                     "media/posts/M06-30-11-biodep-tandil-obras/04-biodep-hoy.jpg",
-                                     "media/posts/M06-30-11-biodep-tandil-obras/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "No son catálogos ni render: son obras reales diseñadas, instaladas y firmadas en Tandil y la zona. 📸⛰️\n\nDesde complejos de cabañas y hosterías hasta viviendas familiares y locales comerciales: cada terreno pide un diseño distinto según la roca, la pendiente, la cantidad de personas y la distancia a la perforación de agua.\n\nEn este carrusel te mostramos instalaciones reales de plantas de tratamiento y lechos nitrificantes que diseñamos y dirigimos en Tandil:\n✔️ Hostería de La Cascada (reacondicionamiento 30 m³ + 250 m² de lechos)\n✔️ Complejo de Cabañas Lafken (planta 7 m³ + 80 m² de lechos)\n✔️ Complejo Tacum-Ruca (planta 8 m³ + 90 m² de lechos)\n✔️ Posada de María y viviendas en Valle Escondido\n\nHoy aplicamos toda esa experiencia con los equipos compactos BIODEP PLUS 2.0 y sistemas modulares para viviendas, cabañas y comercios.\n\n📲 ¿Querés resolver el saneamiento de tu casa o complejo en Tandil o la región? Contanos dónde está el terreno y cuántas personas lo usan. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #ObrasReales #Tandil #CabañasTandil #SaneamientoAmbiental #LechosNitrificantes #IngenieríaCivil #ValleEscondido"
-                  },
-                  {
-                      "id":  "H07",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-12-01T18:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H07-01-12-ing-civil-tips/H07-01-12-ing-civil-tips.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M07",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-12-02T13:00:00-03:00",
-                      "images":  [
-                                     "media/posts/M07-02-12-biodep-costa-alquiler/01-portada.jpg",
-                                     "media/posts/M07-02-12-biodep-costa-alquiler/02-lo-que-no-se-ve.jpg",
-                                     "media/posts/M07-02-12-biodep-costa-alquiler/03-como-protege.jpg",
-                                     "media/posts/M07-02-12-biodep-costa-alquiler/04-casa-construida.jpg",
-                                     "media/posts/M07-02-12-biodep-costa-alquiler/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "Si alquilás tu casa en la costa, sabés que una mala reseña por olor a cloaca cuesta mucho más que el sistema de tratamiento. 💸🏖️\n\nPodés renovar la cocina, el deck y los colchones. Pero si en pleno enero aparece olor en el jardín o tenés que pedir un camión atmosférico con huéspedes adentro, la temporada queda marcada.\n\nUn BIODEP PLUS 2.0 elimina ese problema de raíz:\n✅ Tratamiento cerrado y aireado: cero gas séptico ni olores.\n✅ Sin camión atmosférico durante la estadía.\n✅ Agua tratada y desinfectada con ozono para regar el jardín que sale en tus fotos.\n✅ Se instala directo en el lote, incluso con la casa ya construida.\n\n📲 Contanos en qué localidad de la costa está tu casa de alquiler y cuántas personas recibe. Te decimos qué equipo corresponde. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #AlquilerTemporario #Cariló #Pinamar #CostaEsmeralda #CasasEnLaCosta #SinOlores #SaneamientoAmbiental"
-                  },
-                  {
-                      "id":  "H08",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "Consulta directa",
-                      "scheduled_at":  "2026-12-03T12:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H08-03-12-presupuesto-wa/H08-03-12-presupuesto-wa.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "H09",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-12-04T19:00:00-03:00",
-                      "images":  [
-                                     "media/stories/H09-04-12-cobertura-costa/H09-04-12-cobertura-costa.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M08",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-12-05T11:00:00-03:00",
-                      "images":  [
-                                     "media/posts/M08-05-12-ing-civil-ampliar/01-portada.jpg",
-                                     "media/posts/M08-05-12-ing-civil-ampliar/02-diagnostico.jpg",
-                                     "media/posts/M08-05-12-ing-civil-ampliar/03-que-incluye.jpg",
-                                     "media/posts/M08-05-12-ing-civil-ampliar/04-viviendas.jpg",
-                                     "media/posts/M08-05-12-ing-civil-ampliar/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "¿Estás evaluando ampliar tu casa actual o construir desde cero en Tandil o la zona? 🏠📐\n\nMuchas veces una ampliación mal calculada —apoyar una planta alta sobre muros existentes sin verificar bases, o resolver mal pendientes y desagües— termina costando más que haber planificado bien desde el inicio.\n\nCon nuestra dirección de obra tenés control real en cada etapa:\n1️⃣ Relevamiento técnico y diagnóstico estructural (si es ampliación o refacción).\n2️⃣ Proyecto, planos, cálculo y cómputo de materiales con presupuesto realista.\n3️⃣ Conducción y supervisión directa en obra hasta la entrega final.\n\nTrabajamos viviendas nuevas, ampliaciones y refuncionalizaciones en Tandil, Gardey, Barker y la región.\n\n📲 Contanos qué querés construir o ampliar y en qué localidad está la propiedad. Evaluamos juntos la mejor alternativa antes de arrancar. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #AmpliaciónDeVivienda #ConstrucciónTandil #DirecciónDeObra #Planos #Tandil #ObraNueva"
-                  },
-                  {
-                      "id":  "H10",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP PLUS 2.0",
-                      "scheduled_at":  "2026-12-06T20:00:00-03:00",
-                      "images":  [
-                                     "media/stories/H10-06-12-ozono-sin-cloro/H10-06-12-ozono-sin-cloro.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "H11",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-12-07T12:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H11-07-12-ing-civil-bomba/H11-07-12-ing-civil-bomba.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M09",
-                      "type":  "post",
-                      "formato":  "placa",
-                      "eje":  "BIODEP Tandil",
-                      "scheduled_at":  "2026-12-08T11:00:00-03:00",
-                      "images":  [
-                                     "media/posts/M09-08-12-biodep-tandil-placa/01-placa.jpg"
-                                 ],
-                      "caption":  "¿Tu casa está en un barrio sin red cloacal de Tandil, Gardey o El Centinela? 🏡🌿\n\nInstalar un BIODEP PLUS 2.0 hoy te evita años de llamar al camión atmosférico, malos olores en verano y filtraciones en tu terreno.\n\n✔️ Trata aguas negras y grises en un solo equipo enterrado.\n✔️ Desinfección con ozono sin químicos.\n✔️ Agua limpia apta para riego por goteo en tu parque.\n✔️ Más de 50 años de vida útil, sin cámara de hormigón.\n\n📲 Contanos en qué zona estás y cuántas personas usan la casa. Te asesoramos por WhatsApp (link en la bio/perfil).\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Tandil #Gardey #ElCentinela #LaElena #DonBosco #SinCloacas #SaneamientoSustentable"
-                  },
-                  {
-                      "id":  "H12",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-12-09T20:00:00-03:00",
-                      "images":  [
-                                     "media/stories/H12-09-12-picos-verano/H12-09-12-picos-verano.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M10",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-12-10T18:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M10-10-12-biodep-costa-napa/01-portada.jpg",
-                                     "media/posts/M10-10-12-biodep-costa-napa/02-el-problema-napa.jpg",
-                                     "media/posts/M10-10-12-biodep-costa-napa/03-cotas-instalacion.jpg",
-                                     "media/posts/M10-10-12-biodep-costa-napa/04-por-que-ingenieria.jpg",
-                                     "media/posts/M10-10-12-biodep-costa-napa/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "\"En mi terreno de la costa la napa está a un metro y medio, ¿se puede instalar igual?\" 🌊📏\n\nEs una de las consultas que más recibimos desde Mar del Tuyú y Pinamar hasta Miramar y Necochea. Y la respuesta es sí: justamente en lotes con napa alta es donde más urgente resulta dejar el pozo ciego.\n\nPor qué BIODEP PLUS 2.0 funciona donde un pozo contamina:\n1️⃣ Equipo estanco y autoportante en PRFV: nada entra ni sale sin tratar.\n2️⃣ Instalación flexible: puede ir enterrado, semienterrado o a nivel según la cota de la napa freática.\n3️⃣ Disposición final diseñada a medida: riego por goteo superficial o lecho nitrificante elevado, evitando el contacto con la napa.\n\nComo ingeniera civil evaluamos tu terreno antes de comprar el equipo para que la instalación quede firme, sin flotación ni errores de nivel.\n\n📲 Contanos en qué localidad de la costa está tu lote y a qué profundidad está la napa (si ya la conocés). WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #NapaAlta #CostaEsmeralda #Pinamar #PartidoDeLaCosta #Necochea #Miramar #ConstrucciónEnLaCosta #IngenieríaCivil"
-                  },
-                  {
-                      "id":  "H13",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-12-11T13:00:00-03:00",
-                      "images":  [
-                                     "media/stories/H13-11-12-alquiler-cero/H13-11-12-alquiler-cero.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M11",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-12-12T20:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M11-12-12-ing-civil-infra/01-portada.jpg",
-                                     "media/posts/M11-12-12-ing-civil-infra/02-infraestructura.jpg",
-                                     "media/posts/M11-12-12-ing-civil-infra/03-obras-ejecutadas.jpg",
-                                     "media/posts/M11-12-12-ing-civil-infra/04-por-que-importa.jpg",
-                                     "media/posts/M11-12-12-ing-civil-infra/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "La experiencia en obra pública e infraestructura es lo que después da respaldo en cada vivienda particular. 🏗️🚜\n\nAntes y en paralelo a proyectar casas, nuestra trayectoria incluye:\n🔹 Coordinación de obras en el Hospital Ramón Santamarina (8.000 m² en funcionamiento).\n🔹 Licitaciones públicas ejecutadas para UNICEN y el Municipio de Tandil.\n🔹 Redes de agua, cloacas, apertura de calles y badenes en loteos (como Cerro Leones, Savio, Artigas, Cabral y Gardey).\n🔹 Ensayos de bombeo y estudios del recurso hídrico.\n\nCuando nos confiás tu casa, tu loteo o tu obra civil, hay más de 15 años de obra real detrás de cada plano y cada firma.\n\n📲 ¿Tenés un proyecto de vivienda, loteo o infraestructura en carpeta? Contanos qué necesitás resolver y en qué zona está. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #Infraestructura #Loteos #ObraPública #Tandil #UNICEN #RedesDeAgua #MovimientoDeSuelos #DirecciónDeObra"
-                  },
-                  {
-                      "id":  "H14",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-12-13T19:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H14-13-12-ing-civil-presup/H14-13-12-ing-civil-presup.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M12",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Tandil",
-                      "scheduled_at":  "2026-12-14T12:45:00-03:00",
-                      "images":  [
-                                     "media/posts/M12-14-12-biodep-tandil-instal/01-portada.jpg",
-                                     "media/posts/M12-14-12-biodep-tandil-instal/02-autoportante.jpg",
-                                     "media/posts/M12-14-12-biodep-tandil-instal/03-pasos.jpg",
-                                     "media/posts/M12-14-12-biodep-tandil-instal/04-tapas.jpg",
-                                     "media/posts/M12-14-12-biodep-tandil-instal/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "¿Cuánto tarda y qué obra requiere instalar un BIODEP PLUS 2.0? ⏱️🛠️\n\nMuchos piensan que colocar una planta de tratamiento requiere semanas de albañilería y cámaras de hormigón armado. Con BIODEP PLUS 2.0 es mucho más directo:\n\n1️⃣ Relevamiento y cálculo del modelo y ubicación en el lote.\n2️⃣ Excavación simple y asiento de arena nivelado (sin obra civil de contención).\n3️⃣ Colocación del equipo autoportante en PRFV (vida útil superior a 50 años).\n4️⃣ Conexión de entrada cloacal, salida a riego por goteo o lecho nitrificante, y puesta en marcha.\n\nEn pocos días queda enterrado, silencioso, con mínimo consumo eléctrico y funcionando solo.\n\n📲 ¿Estás construyendo o querés reemplazar el pozo ciego en Tandil o la zona? Contanos cómo es tu terreno y te pasamos los detalles. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Instalación #Tandil #ObraLimpia #SaneamientoAmbiental #SinCloacas #PRFV"
-                  },
-                  {
-                      "id":  "H15",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Tandil",
-                      "scheduled_at":  "2026-12-15T18:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H15-15-12-tandil-50-anos/H15-15-12-tandil-50-anos.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M13",
-                      "type":  "post",
-                      "formato":  "carrusel",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-12-16T20:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M13-16-12-biodep-costa-riego/01-portada.jpg",
-                                     "media/posts/M13-16-12-biodep-costa-riego/02-circulo.jpg",
-                                     "media/posts/M13-16-12-biodep-costa-riego/03-por-que-ozono.jpg",
-                                     "media/posts/M13-16-12-biodep-costa-riego/04-barros-abono.jpg",
-                                     "media/posts/M13-16-12-biodep-costa-riego/05-cierre-cta.jpg"
-                                 ],
-                      "caption":  "En verano, regar el jardín en la costa cuesta agua y perforación. ¿Y si el agua tratada de tu casa volviera sola a tus plantas? 🌱💧\n\nEl BIODEP PLUS 2.0 termina su ciclo con desinfección por ozono (O₃), sin cloro ni químicos residuales. Eso significa que el agua tratada sale limpia, sin olor y lista para riego subterráneo por goteo en parques, cercos vivos, pinos y jardines ornamentales.\n\nQué lograste en un solo paso:\n✅ Dejás de enterrar efluente crudo cerca de la napa.\n✅ Bajás el consumo de tu bomba de perforación justo en enero y febrero.\n✅ Mantenés verde el jardín de tu casa o complejo de cabañas con costo cero de agua.\n\n📲 ¿Querés ver cómo diseñar el riego por goteo con BIODEP PLUS 2.0 en tu lote costero? Contanos dónde está tu casa o complejo. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #RiegoPorGoteo #AguaTratada #Ozono #MarDeLasPampas #Cariló #Pinamar #EconomíaCircular #CasasEnLaCosta"
-                  },
-                  {
-                      "id":  "H16",
-                      "type":  "story",
-                      "formato":  "historia",
-                      "eje":  "BIODEP Costa",
-                      "scheduled_at":  "2026-12-17T12:30:00-03:00",
-                      "images":  [
-                                     "media/stories/H16-17-12-riego-jardin/H16-17-12-riego-jardin.jpg"
-                                 ]
-                  },
-                  {
-                      "id":  "M14",
-                      "type":  "post",
-                      "formato":  "placa",
-                      "eje":  "Ingeniería Civil",
-                      "scheduled_at":  "2026-12-17T18:30:00-03:00",
-                      "images":  [
-                                     "media/posts/M14-17-12-ing-civil-planificar/01-placa.jpg"
-                                 ],
-                      "caption":  "Si tenés un lote en Tandil o la zona —o estás pensando en ampliar tu casa o encarar una obra civil—, este es el mejor momento para resolver proyecto, cálculo y cómputo con tiempo antes de mover la primera máquina. 📐🏡\n\n✔️ Vivienda nueva, ampliación o refacción.\n✔️ Legajo técnico, cálculo estructural y presupuesto real.\n✔️ Dirección y ejecución de obra hasta la entrega final.\n\n📲 Contanos qué querés construir y en qué localidad está tu terreno. Escribinos por mensaje o al WhatsApp en la bio/perfil y coordinamos una primera charla.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ConstrucciónTandil #ProyectosDeCasas #Tandil #DirecciónDeObra #PlanosYPresupuesto"
-                  }
-              ]
+  "fb_page_id": "108748417283325",
+  "ig_user_id": "17841427135524717",
+  "media_base_url": "https://ericvarelait-sys.github.io/mdr-social-autopost/",
+  "items": [
+    {
+      "id": "M01",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-11-19T20:30:00-03:00",
+      "images": [
+        "media/posts/M01-19-11-biodep-costa/01-portada.jpg",
+        "media/posts/M01-19-11-biodep-costa/02-arena-y-napa.jpg",
+        "media/posts/M01-19-11-biodep-costa/03-comparativa-directa.jpg",
+        "media/posts/M01-19-11-biodep-costa/04-tratamiento-local.jpg",
+        "media/posts/M01-19-11-biodep-costa/05-ventajas-lote-costero.jpg",
+        "media/posts/M01-19-11-biodep-costa/06-cierre-cta.jpg"
+      ],
+      "caption": "Si tenés o estás construyendo tu casa cerca del mar, el saneamiento no se resuelve con un pozo ciego. 🌊🏖️\n\nEn terrenos costeros, entre médanos y napas altas, la arena no filtra: deja pasar el líquido crudo directo hacia abajo. Un pozo tradicional o un biodigestor básico apenas retienen sólidos y siguen volcando efluente sin desinfectar al suelo.\n\nCon un sistema BIODEP PLUS 2.0 tratás el efluente de forma local, adentro del equipo y en 4 etapas controladas:\n\n1️⃣ Pretratamiento anaeróbico\n2️⃣ Aireación biológica (sin gases ni olores)\n3️⃣ Sedimentación y recirculación\n4️⃣ Desinfección final con ozono (sin cloro ni químicos)\n\n¿Qué diferencia concreta hace en una casa de playa?\n✅ Cero olores en verano, incluso con casa llena o huéspedes.\n✅ Sin depender del camión atmosférico en enero.\n✅ Equipo autoportante en PRFV con más de 50 años de vida útil.\n✅ Instalación adaptable a napa alta (enterrado, semienterrado o a nivel).\n✅ Agua tratada y desinfectada, reutilizable para riego por goteo o lecho nitrificante.\n\nComo ingeniera civil y representante oficial de Biodep Argentina, estudiamos tu lote, la profundidad de la napa y la cantidad real de personas en temporada para dimensionar e instalar el equipo exacto.\n\n📲 Contanos en qué localidad está tu lote, cuántas personas usan la casa y si ya está construida o en proyecto. Te decimos qué BIODEP PLUS 2.0 corresponde. Escribinos por DM o al WhatsApp en la bio.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #CasasEnLaCosta #ConstrucciónEnLaCosta #Pinamar #Cariló #CostaEsmeralda #MarDeLasPampas #VillaGesell #SaneamientoSustentable #SinCloacas #TratamientoDeEfluentes #IngenieríaAmbiental"
+    },
+    {
+      "id": "H01",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-11-20T18:30:00-03:00",
+      "images": [
+        "media/stories/H01-20-11-costa-pozo/H01-20-11-costa-pozo.jpg"
+      ]
+    },
+    {
+      "id": "M02",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-11-21T11:00:00-03:00",
+      "images": [
+        "media/posts/M02-21-11-ing-civil/01-portada.jpg",
+        "media/posts/M02-21-11-ing-civil/02-servicios-ingenieria.jpg",
+        "media/posts/M02-21-11-ing-civil/03-por-que-con-ingeniera.jpg",
+        "media/posts/M02-21-11-ing-civil/04-trayectoria-real.jpg",
+        "media/posts/M02-21-11-ing-civil/05-como-trabajamos.jpg",
+        "media/posts/M02-21-11-ing-civil/06-cierre-cta.jpg"
+      ],
+      "caption": "Tu casa empieza mucho antes del primer ladrillo. 📐🏗️\n\nConstruir o ampliar sin un proyecto técnico y un cómputo real detrás es la forma más rápida de gastar de más, frenar la obra a mitad de camino o arrastrar fallas estructurales.\n\nComo ingeniera civil (UNCPBA 2005) con más de 15 años en obra —desde viviendas familiares hasta licitaciones públicas y coordinación edilicia en el Hospital Ramón Santamarina—, trabajamos cada proyecto de principio a fin:\n\n🔹 Proyecto y legajo técnico completo (planos, estructura e instalaciones).\n🔹 Cómputo de materiales y presupuesto realista antes de empezar.\n🔹 Dirección y ejecución de obra en terreno, por administración o contrato.\n🔹 Redes de infraestructura, movimiento de suelos y gestiones técnicas.\n\nUna sola responsable técnica que piensa el proyecto, dirige la obra y la firma hasta la entrega final.\n\n📲 ¿Tenés un proyecto de vivienda, ampliación u obra civil en carpeta? Contanos qué querés hacer, en qué localidad está el terreno y en qué etapa estás. Te asesoramos desde la primera charla antes de que gastes de más. Escribinos por DM o al WhatsApp en la bio.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ProyectoYDirecciónDeObra #ConstrucciónDeViviendas #ObraCivil #ArquitecturaEIngeniería #Tandil #DirecciónDeObra #Construcción #PlanosYPresupuesto #ViviendaFamiliar #IngenieraCivil"
+    },
+    {
+      "id": "H02",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-11-22T20:00:00-03:00",
+      "images": [
+        "media/stories/H02-22-11-ing-civil-obra/H02-22-11-ing-civil-obra.jpg"
+      ]
+    },
+    {
+      "id": "M03",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Tandil",
+      "scheduled_at": "2026-11-23T12:30:00-03:00",
+      "images": [
+        "media/posts/M03-23-11-biodep-tandil/01-portada.jpg",
+        "media/posts/M03-23-11-biodep-tandil/02-suelo-tandil.jpg",
+        "media/posts/M03-23-11-biodep-tandil/03-como-lo-resuelve.jpg",
+        "media/posts/M03-23-11-biodep-tandil/04-riego-y-ahorro.jpg",
+        "media/posts/M03-23-11-biodep-tandil/05-cierre-cta.jpg"
+      ],
+      "caption": "¿Tenés casa o cabaña en Tandil y el pozo ciego se llena cada vez más seguido? ⛰️🏡\n\nEn las sierras y gran parte de la zona, el suelo es piedra o arcilla pesada: no absorbe nada. Cuando la casa se usa todos los días —o cuando llegan visitas—, el pozo se satura, aparece el olor y el camión atmosférico vuelve a pasar la factura.\n\nUn BIODEP PLUS 2.0 no depende de que la tierra absorba efluente crudo:\n1️⃣ Pretratamiento anaeróbico de sólidos\n2️⃣ Aireación biológica continua (cero olor)\n3️⃣ Sedimentación y recirculación\n4️⃣ Desinfección con ozono, sin cloro ni químicos\n\nEl líquido sale tratado y limpio, listo para reutilizar en riego por goteo o infiltrar controlado en lecho nitrificante, olvidándote del camión atmosférico en plena temporada.\n\nComo ingeniera civil y representante oficial de Biodep Argentina en Tandil y la zona, estudiamos tu terreno, diseñamos el sistema completo y dirigimos la obra con firma profesional.\n\n📲 Contanos en qué barrio o zona de Tandil estás, cuántas personas usan la casa y si ya está construida. Te decimos qué BIODEP PLUS 2.0 corresponde. Escribinos por mensaje o al WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Tandil #SierrasDeTandil #SinCloacas #PozoCiego #SaneamientoAmbiental #TratamientoDeEfluentes #CabañasEnTandil #IngenieríaCivil"
+    },
+    {
+      "id": "H03",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Tandil",
+      "scheduled_at": "2026-11-24T18:30:00-03:00",
+      "images": [
+        "media/stories/H03-24-11-tandil-piedra/H03-24-11-tandil-piedra.jpg"
+      ]
+    },
+    {
+      "id": "M04",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-11-25T18:30:00-03:00",
+      "images": [
+        "media/posts/M04-25-11-biodep-costa-hoteles/01-portada.jpg",
+        "media/posts/M04-25-11-biodep-costa-hoteles/02-riesgo-temporada.jpg",
+        "media/posts/M04-25-11-biodep-costa-hoteles/03-dimensionamiento.jpg",
+        "media/posts/M04-25-11-biodep-costa-hoteles/04-ventajas-hoteleria.jpg",
+        "media/posts/M04-25-11-biodep-costa-hoteles/05-cobertura.jpg",
+        "media/posts/M04-25-11-biodep-costa-hoteles/06-cierre-cta.jpg"
+      ],
+      "caption": "¿Tenés hotel, hostería o complejo de cabañas en la costa? El sistema cloacal no puede fallar con ocupación al 100%. 🏨🌊\n\nEn temporada alta, un pozo saturado o con olor arruina la estadía de tus huéspedes y genera reseñas imposibles de borrar. Y conseguir camión atmosférico en enero en calles de arena nunca es simple ni barato.\n\nCon la línea BIODEP PLUS 2.0 y plantas modulares dimensionadas por ingeniería:\n✅ Cero olores en habitaciones, decks y parques (proceso cerrado y aireado).\n✅ Funcionamiento continuo pensado para picos reales de huéspedes.\n✅ Agua tratada y desinfectada con ozono, aprovechable para mantener verde el parque de tu complejo.\n✅ Proyecto, dimensionamiento, instalación y firma profesional de principio a fin.\n\nTrabajamos en toda la Costa Atlántica de la Provincia de Buenos Aires: Pinamar, Cariló, Villa Gesell, Mar de las Pampas, Mar Azul, Costa Esmeralda, Miramar, Necochea y Partido de la Costa.\n\n📲 Contanos cuántas cabañas o plazas tiene tu complejo y en qué localidad está. Te armamos el dimensionamiento exacto. Escribinos por mensaje o al WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #HotelesEnLaCosta #ComplejoDeCabañas #VillaGesell #Pinamar #MarDeLasPampas #TurismoSustentable #CostaAtlántica #SaneamientoComercial"
+    },
+    {
+      "id": "H04",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-11-26T12:30:00-03:00",
+      "images": [
+        "media/stories/H04-26-11-costa-cabanas/H04-26-11-costa-cabanas.jpg"
+      ]
+    },
+    {
+      "id": "H05",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Tandil",
+      "scheduled_at": "2026-11-27T19:30:00-03:00",
+      "images": [
+        "media/stories/H05-27-11-tandil-obras/H05-27-11-tandil-obras.jpg"
+      ]
+    },
+    {
+      "id": "M05",
+      "type": "post",
+      "formato": "placa",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-11-28T10:30:00-03:00",
+      "images": [
+        "media/posts/M05-28-11-ing-civil-errores/01-placa.jpg"
+      ],
+      "caption": "Arrancar una obra sin legajo técnico ni cómputo previo casi siempre sale más caro que proyectar bien desde el día uno. 📐⚠️\n\nEstos 3 errores son los que más vemos cuando alguien empieza a construir o ampliar sin dirección de ingeniería:\n\n1️⃣ Construir sin cómputo real de materiales: se compra de más o falta material crítico en plena etapa de obra.\n2️⃣ Improvisar fundaciones e instalaciones en terreno: arreglar humedad, desagües o fisuras con la casa terminada cuesta el triple.\n3️⃣ No tener una dirección técnica única: gremios sin coordinación, cambios sobre la marcha y plazos que se duplican.\n\nEn Marta de Rico Ingeniería proyectamos, calculamos y dirigimos viviendas y obras civiles en Tandil y la zona con presupuesto claro antes del primer ladrillo.\n\n📲 ¿Tenés un proyecto o ampliación en carpeta? Contanos qué querés construir y en qué localidad está el lote. Escribinos por mensaje o al WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ConstrucciónTandil #DirecciónDeObra #ProyectoDeVivienda #ObraCivil #Tandil #PresupuestoDeObra"
+    },
+    {
+      "id": "H06",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP PLUS 2.0",
+      "scheduled_at": "2026-11-29T20:00:00-03:00",
+      "images": [
+        "media/stories/H06-29-11-4-etapas/H06-29-11-4-etapas.jpg"
+      ]
+    },
+    {
+      "id": "M06",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Tandil",
+      "scheduled_at": "2026-11-30T20:30:00-03:00",
+      "images": [
+        "media/posts/M06-30-11-biodep-tandil-obras/01-portada.jpg",
+        "media/posts/M06-30-11-biodep-tandil-obras/02-lafken-y-cascada.jpg",
+        "media/posts/M06-30-11-biodep-tandil-obras/03-tacum-y-posada.jpg",
+        "media/posts/M06-30-11-biodep-tandil-obras/04-biodep-hoy.jpg",
+        "media/posts/M06-30-11-biodep-tandil-obras/05-cierre-cta.jpg"
+      ],
+      "caption": "No son catálogos ni render: son obras reales diseñadas, instaladas y firmadas en Tandil y la zona. 📸⛰️\n\nDesde complejos de cabañas y hosterías hasta viviendas familiares y locales comerciales: cada terreno pide un diseño distinto según la roca, la pendiente, la cantidad de personas y la distancia a la perforación de agua.\n\nEn este carrusel te mostramos instalaciones reales de plantas de tratamiento y lechos nitrificantes que diseñamos y dirigimos en Tandil:\n✔️ Hostería de La Cascada (reacondicionamiento 30 m³ + 250 m² de lechos)\n✔️ Complejo de Cabañas Lafken (planta 7 m³ + 80 m² de lechos)\n✔️ Complejo Tacum-Ruca (planta 8 m³ + 90 m² de lechos)\n✔️ Posada de María y viviendas en Valle Escondido\n\nHoy aplicamos toda esa experiencia con los equipos compactos BIODEP PLUS 2.0 y sistemas modulares para viviendas, cabañas y comercios.\n\n📲 ¿Querés resolver el saneamiento de tu casa o complejo en Tandil o la región? Contanos dónde está el terreno y cuántas personas lo usan. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #ObrasReales #Tandil #CabañasTandil #SaneamientoAmbiental #LechosNitrificantes #IngenieríaCivil #ValleEscondido"
+    },
+    {
+      "id": "H07",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-12-01T18:30:00-03:00",
+      "images": [
+        "media/stories/H07-01-12-ing-civil-tips/H07-01-12-ing-civil-tips.jpg"
+      ]
+    },
+    {
+      "id": "M07",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-12-02T13:00:00-03:00",
+      "images": [
+        "media/posts/M07-02-12-biodep-costa-alquiler/01-portada.jpg",
+        "media/posts/M07-02-12-biodep-costa-alquiler/02-lo-que-no-se-ve.jpg",
+        "media/posts/M07-02-12-biodep-costa-alquiler/03-como-protege.jpg",
+        "media/posts/M07-02-12-biodep-costa-alquiler/04-casa-construida.jpg",
+        "media/posts/M07-02-12-biodep-costa-alquiler/05-cierre-cta.jpg"
+      ],
+      "caption": "Si alquilás tu casa en la costa, sabés que una mala reseña por olor a cloaca cuesta mucho más que el sistema de tratamiento. 💸🏖️\n\nPodés renovar la cocina, el deck y los colchones. Pero si en pleno enero aparece olor en el jardín o tenés que pedir un camión atmosférico con huéspedes adentro, la temporada queda marcada.\n\nUn BIODEP PLUS 2.0 elimina ese problema de raíz:\n✅ Tratamiento cerrado y aireado: cero gas séptico ni olores.\n✅ Sin camión atmosférico durante la estadía.\n✅ Agua tratada y desinfectada con ozono para regar el jardín que sale en tus fotos.\n✅ Se instala directo en el lote, incluso con la casa ya construida.\n\n📲 Contanos en qué localidad de la costa está tu casa de alquiler y cuántas personas recibe. Te decimos qué equipo corresponde. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #AlquilerTemporario #Cariló #Pinamar #CostaEsmeralda #CasasEnLaCosta #SinOlores #SaneamientoAmbiental"
+    },
+    {
+      "id": "H08",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Consulta directa",
+      "scheduled_at": "2026-12-03T12:30:00-03:00",
+      "images": [
+        "media/stories/H08-03-12-presupuesto-wa/H08-03-12-presupuesto-wa.jpg"
+      ]
+    },
+    {
+      "id": "H09",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-12-04T19:00:00-03:00",
+      "images": [
+        "media/stories/H09-04-12-cobertura-costa/H09-04-12-cobertura-costa.jpg"
+      ]
+    },
+    {
+      "id": "M08",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-12-05T11:00:00-03:00",
+      "images": [
+        "media/posts/M08-05-12-ing-civil-ampliar/01-portada.jpg",
+        "media/posts/M08-05-12-ing-civil-ampliar/02-diagnostico.jpg",
+        "media/posts/M08-05-12-ing-civil-ampliar/03-que-incluye.jpg",
+        "media/posts/M08-05-12-ing-civil-ampliar/04-viviendas.jpg",
+        "media/posts/M08-05-12-ing-civil-ampliar/05-cierre-cta.jpg"
+      ],
+      "caption": "¿Estás evaluando ampliar tu casa actual o construir desde cero en Tandil o la zona? 🏠📐\n\nMuchas veces una ampliación mal calculada —apoyar una planta alta sobre muros existentes sin verificar bases, o resolver mal pendientes y desagües— termina costando más que haber planificado bien desde el inicio.\n\nCon nuestra dirección de obra tenés control real en cada etapa:\n1️⃣ Relevamiento técnico y diagnóstico estructural (si es ampliación o refacción).\n2️⃣ Proyecto, planos, cálculo y cómputo de materiales con presupuesto realista.\n3️⃣ Conducción y supervisión directa en obra hasta la entrega final.\n\nTrabajamos viviendas nuevas, ampliaciones y refuncionalizaciones en Tandil, Gardey, Barker y la región.\n\n📲 Contanos qué querés construir o ampliar y en qué localidad está la propiedad. Evaluamos juntos la mejor alternativa antes de arrancar. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #AmpliaciónDeVivienda #ConstrucciónTandil #DirecciónDeObra #Planos #Tandil #ObraNueva"
+    },
+    {
+      "id": "H10",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP PLUS 2.0",
+      "scheduled_at": "2026-12-06T20:00:00-03:00",
+      "images": [
+        "media/stories/H10-06-12-ozono-sin-cloro/H10-06-12-ozono-sin-cloro.jpg"
+      ]
+    },
+    {
+      "id": "H11",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-12-07T12:30:00-03:00",
+      "images": [
+        "media/stories/H11-07-12-ing-civil-bomba/H11-07-12-ing-civil-bomba.jpg"
+      ]
+    },
+    {
+      "id": "M09",
+      "type": "post",
+      "formato": "placa",
+      "eje": "BIODEP Tandil",
+      "scheduled_at": "2026-12-08T11:00:00-03:00",
+      "images": [
+        "media/posts/M09-08-12-biodep-tandil-placa/01-placa.jpg"
+      ],
+      "caption": "¿Tu casa está en un barrio sin red cloacal de Tandil, Gardey o El Centinela? 🏡🌿\n\nInstalar un BIODEP PLUS 2.0 hoy te evita años de llamar al camión atmosférico, malos olores en verano y filtraciones en tu terreno.\n\n✔️ Trata aguas negras y grises en un solo equipo enterrado.\n✔️ Desinfección con ozono sin químicos.\n✔️ Agua limpia apta para riego por goteo en tu parque.\n✔️ Más de 50 años de vida útil, sin cámara de hormigón.\n\n📲 Contanos en qué zona estás y cuántas personas usan la casa. Te asesoramos por WhatsApp (link en la bio/perfil).\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Tandil #Gardey #ElCentinela #LaElena #DonBosco #SinCloacas #SaneamientoSustentable"
+    },
+    {
+      "id": "H12",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-12-09T20:00:00-03:00",
+      "images": [
+        "media/stories/H12-09-12-picos-verano/H12-09-12-picos-verano.jpg"
+      ]
+    },
+    {
+      "id": "M10",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-12-10T18:30:00-03:00",
+      "images": [
+        "media/posts/M10-10-12-biodep-costa-napa/01-portada.jpg",
+        "media/posts/M10-10-12-biodep-costa-napa/02-el-problema-napa.jpg",
+        "media/posts/M10-10-12-biodep-costa-napa/03-cotas-instalacion.jpg",
+        "media/posts/M10-10-12-biodep-costa-napa/04-por-que-ingenieria.jpg",
+        "media/posts/M10-10-12-biodep-costa-napa/05-cierre-cta.jpg"
+      ],
+      "caption": "\"En mi terreno de la costa la napa está a un metro y medio, ¿se puede instalar igual?\" 🌊📏\n\nEs una de las consultas que más recibimos desde Mar del Tuyú y Pinamar hasta Miramar y Necochea. Y la respuesta es sí: justamente en lotes con napa alta es donde más urgente resulta dejar el pozo ciego.\n\nPor qué BIODEP PLUS 2.0 funciona donde un pozo contamina:\n1️⃣ Equipo estanco y autoportante en PRFV: nada entra ni sale sin tratar.\n2️⃣ Instalación flexible: puede ir enterrado, semienterrado o a nivel según la cota de la napa freática.\n3️⃣ Disposición final diseñada a medida: riego por goteo superficial o lecho nitrificante elevado, evitando el contacto con la napa.\n\nComo ingeniera civil evaluamos tu terreno antes de comprar el equipo para que la instalación quede firme, sin flotación ni errores de nivel.\n\n📲 Contanos en qué localidad de la costa está tu lote y a qué profundidad está la napa (si ya la conocés). WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #NapaAlta #CostaEsmeralda #Pinamar #PartidoDeLaCosta #Necochea #Miramar #ConstrucciónEnLaCosta #IngenieríaCivil"
+    },
+    {
+      "id": "H13",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-12-11T13:00:00-03:00",
+      "images": [
+        "media/stories/H13-11-12-alquiler-cero/H13-11-12-alquiler-cero.jpg"
+      ]
+    },
+    {
+      "id": "M11",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-12-12T20:30:00-03:00",
+      "images": [
+        "media/posts/M11-12-12-ing-civil-infra/01-portada.jpg",
+        "media/posts/M11-12-12-ing-civil-infra/02-infraestructura.jpg",
+        "media/posts/M11-12-12-ing-civil-infra/03-obras-ejecutadas.jpg",
+        "media/posts/M11-12-12-ing-civil-infra/04-por-que-importa.jpg",
+        "media/posts/M11-12-12-ing-civil-infra/05-cierre-cta.jpg"
+      ],
+      "caption": "La experiencia en obra pública e infraestructura es lo que después da respaldo en cada vivienda particular. 🏗️🚜\n\nAntes y en paralelo a proyectar casas, nuestra trayectoria incluye:\n🔹 Coordinación de obras en el Hospital Ramón Santamarina (8.000 m² en funcionamiento).\n🔹 Licitaciones públicas ejecutadas para UNICEN y el Municipio de Tandil.\n🔹 Redes de agua, cloacas, apertura de calles y badenes en loteos (como Cerro Leones, Savio, Artigas, Cabral y Gardey).\n🔹 Ensayos de bombeo y estudios del recurso hídrico.\n\nCuando nos confiás tu casa, tu loteo o tu obra civil, hay más de 15 años de obra real detrás de cada plano y cada firma.\n\n📲 ¿Tenés un proyecto de vivienda, loteo o infraestructura en carpeta? Contanos qué necesitás resolver y en qué zona está. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #Infraestructura #Loteos #ObraPública #Tandil #UNICEN #RedesDeAgua #MovimientoDeSuelos #DirecciónDeObra"
+    },
+    {
+      "id": "H14",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-12-13T19:30:00-03:00",
+      "images": [
+        "media/stories/H14-13-12-ing-civil-presup/H14-13-12-ing-civil-presup.jpg"
+      ]
+    },
+    {
+      "id": "M12",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Tandil",
+      "scheduled_at": "2026-12-14T12:45:00-03:00",
+      "images": [
+        "media/posts/M12-14-12-biodep-tandil-instal/01-portada.jpg",
+        "media/posts/M12-14-12-biodep-tandil-instal/02-autoportante.jpg",
+        "media/posts/M12-14-12-biodep-tandil-instal/03-pasos.jpg",
+        "media/posts/M12-14-12-biodep-tandil-instal/04-tapas.jpg",
+        "media/posts/M12-14-12-biodep-tandil-instal/05-cierre-cta.jpg"
+      ],
+      "caption": "¿Cuánto tarda y qué obra requiere instalar un BIODEP PLUS 2.0? ⏱️🛠️\n\nMuchos piensan que colocar una planta de tratamiento requiere semanas de albañilería y cámaras de hormigón armado. Con BIODEP PLUS 2.0 es mucho más directo:\n\n1️⃣ Relevamiento y cálculo del modelo y ubicación en el lote.\n2️⃣ Excavación simple y asiento de arena nivelado (sin obra civil de contención).\n3️⃣ Colocación del equipo autoportante en PRFV (vida útil superior a 50 años).\n4️⃣ Conexión de entrada cloacal, salida a riego por goteo o lecho nitrificante, y puesta en marcha.\n\nEn pocos días queda enterrado, silencioso, con mínimo consumo eléctrico y funcionando solo.\n\n📲 ¿Estás construyendo o querés reemplazar el pozo ciego en Tandil o la zona? Contanos cómo es tu terreno y te pasamos los detalles. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Instalación #Tandil #ObraLimpia #SaneamientoAmbiental #SinCloacas #PRFV"
+    },
+    {
+      "id": "H15",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Tandil",
+      "scheduled_at": "2026-12-15T18:30:00-03:00",
+      "images": [
+        "media/stories/H15-15-12-tandil-50-anos/H15-15-12-tandil-50-anos.jpg"
+      ]
+    },
+    {
+      "id": "M13",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-12-16T20:30:00-03:00",
+      "images": [
+        "media/posts/M13-16-12-biodep-costa-riego/01-portada.jpg",
+        "media/posts/M13-16-12-biodep-costa-riego/02-circulo.jpg",
+        "media/posts/M13-16-12-biodep-costa-riego/03-por-que-ozono.jpg",
+        "media/posts/M13-16-12-biodep-costa-riego/04-barros-abono.jpg",
+        "media/posts/M13-16-12-biodep-costa-riego/05-cierre-cta.jpg"
+      ],
+      "caption": "En verano, regar el jardín en la costa cuesta agua y perforación. ¿Y si el agua tratada de tu casa volviera sola a tus plantas? 🌱💧\n\nEl BIODEP PLUS 2.0 termina su ciclo con desinfección por ozono (O₃), sin cloro ni químicos residuales. Eso significa que el agua tratada sale limpia, sin olor y lista para riego subterráneo por goteo en parques, cercos vivos, pinos y jardines ornamentales.\n\nQué lograste en un solo paso:\n✅ Dejás de enterrar efluente crudo cerca de la napa.\n✅ Bajás el consumo de tu bomba de perforación justo en enero y febrero.\n✅ Mantenés verde el jardín de tu casa o complejo de cabañas con costo cero de agua.\n\n📲 ¿Querés ver cómo diseñar el riego por goteo con BIODEP PLUS 2.0 en tu lote costero? Contanos dónde está tu casa o complejo. WhatsApp en la bio/perfil.\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #RiegoPorGoteo #AguaTratada #Ozono #MarDeLasPampas #Cariló #Pinamar #EconomíaCircular #CasasEnLaCosta"
+    },
+    {
+      "id": "H16",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Costa",
+      "scheduled_at": "2026-12-17T12:30:00-03:00",
+      "images": [
+        "media/stories/H16-17-12-riego-jardin/H16-17-12-riego-jardin.jpg"
+      ]
+    },
+    {
+      "id": "M14",
+      "type": "post",
+      "formato": "placa",
+      "eje": "Ingeniería Civil",
+      "scheduled_at": "2026-12-17T18:30:00-03:00",
+      "images": [
+        "media/posts/M14-17-12-ing-civil-planificar/01-placa.jpg"
+      ],
+      "caption": "Si tenés un lote en Tandil o la zona —o estás pensando en ampliar tu casa o encarar una obra civil—, este es el mejor momento para resolver proyecto, cálculo y cómputo con tiempo antes de mover la primera máquina. 📐🏡\n\n✔️ Vivienda nueva, ampliación o refacción.\n✔️ Legajo técnico, cálculo estructural y presupuesto real.\n✔️ Dirección y ejecución de obra hasta la entrega final.\n\n📲 Contanos qué querés construir y en qué localidad está tu terreno. Escribinos por mensaje o al WhatsApp en la bio/perfil y coordinamos una primera charla.\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ConstrucciónTandil #ProyectosDeCasas #Tandil #DirecciónDeObra #PlanosYPresupuesto"
+    },
+    {
+      "id": "M15",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Obra Real · Civil",
+      "scheduled_at": "2026-12-18T19:00:00-03:00",
+      "images": [
+        "media/posts/M15-18-12-obra-estancia-miramur/01-portada.jpg",
+        "media/posts/M15-18-12-obra-estancia-miramur/02-etapa-1.jpg",
+        "media/posts/M15-18-12-obra-estancia-miramur/03-etapa-2.jpg",
+        "media/posts/M15-18-12-obra-estancia-miramur/04-etapa-3.jpg",
+        "media/posts/M15-18-12-obra-estancia-miramur/05-obra-terminada.jpg",
+        "media/posts/M15-18-12-obra-estancia-miramur/06-cierre-cta.jpg"
+      ],
+      "caption": "Mejoras edilicias en Estancia Miramur — Así recuperamos esta propiedad paso a paso. 🏡📐\n\n✔️ Desarme de cubierta antigua y renovación completa de techo, tirantería, machimbre y chapas.\n✔️ Saneamiento de muros con humedad, revoques completos y zócalos impermeables.\n✔️ Colocación de nuevas aberturas en arco con herrería, pintura general y puesta en valor de galería.\n✔️ Dirección técnica de principio a fin.\n\n📲 ¿Tenés una casa, casco de campo o cabaña que necesita refacción en Tandil o la zona? Contanos qué querés hacer y coordinamos visita técnica. Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ObraReal #EstanciaMiramur #RefacciónIntegral #DirecciónDeObra #Tandil #AntesYDespués"
+    },
+    {
+      "id": "H17",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP 25-40",
+      "scheduled_at": "2026-12-19T12:30:00-03:00",
+      "images": [
+        "media/stories/H17-19-12-biodep-primera-casa/H17-19-12-biodep-primera-casa.jpg"
+      ]
+    },
+    {
+      "id": "M16",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP 25-40",
+      "scheduled_at": "2026-12-20T11:00:00-03:00",
+      "images": [
+        "media/posts/M16-20-12-biodep-20-primera-casa/01-portada.jpg",
+        "media/posts/M16-20-12-biodep-20-primera-casa/02-modelo-biodep-20.jpg",
+        "media/posts/M16-20-12-biodep-20-primera-casa/03-como-funciona-4-etapas.jpg",
+        "media/posts/M16-20-12-biodep-20-primera-casa/04-dudas-frecuentes.jpg",
+        "media/posts/M16-20-12-biodep-20-primera-casa/05-cierre-cta.jpg"
+      ],
+      "caption": "¿Estás construyendo o reciclando tu primera casa en un barrio sin cloacas? 🏡🌱\n\nHoy podés olvidarte del pozo ciego tradicional y cuidar el agua de tu terreno desde el día uno con BIODEP PLUS 2.0.\n\n✅ Modelo BIODEP PLUS 2.0: 2,4 m³ · hasta 5 personas permanentes (1,3 m³/día).\n✅ Medidas compactas: 2,40 m de largo × Ø 1,10 m.\n✅ Recupera el 100% del agua desinfectada con ozono (sin cloro) para riego por goteo (incluye bomba).\n✅ Admite aguas negras, grises y papel higiénico.\n✅ PRFV autoportante con +50 años de vida útil.\n\n📲 Contanos en qué localidad está tu casa y en qué etapa está tu obra. Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\nVendedora oficial de BIODEP Argentina\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #PrimeraCasa #CasaSustentable #SinCloacas #RiegoPorGoteo #CuidadoDelAgua"
+    },
+    {
+      "id": "H18",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Reutilización · Pedir ayuda",
+      "scheduled_at": "2026-12-21T18:30:00-03:00",
+      "images": [
+        "media/stories/H18-21-12-reutil-humedad-ayuda/H18-21-12-reutil-humedad-ayuda.jpg"
+      ]
+    },
+    {
+      "id": "M17",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP 40-70",
+      "scheduled_at": "2026-12-22T12:30:00-03:00",
+      "images": [
+        "media/posts/M17-22-12-biodep-20-cabanas/01-portada.jpg",
+        "media/posts/M17-22-12-biodep-20-cabanas/02-temporada-y-capacidad.jpg",
+        "media/posts/M17-22-12-biodep-20-cabanas/03-instalacion-sin-obra-civil.jpg",
+        "media/posts/M17-22-12-biodep-20-cabanas/04-dudas-propietarios.jpg",
+        "media/posts/M17-22-12-biodep-20-cabanas/05-cierre-cta.jpg"
+      ],
+      "caption": "¿Tenés cabañas, un complejo turístico o una casa pensada para alquiler o inversión? 🏨🏡\n\nUn pozo ciego saturado, los malos olores en el jardín o pedir un camión atmosférico en temporada alta complican a tus huéspedes y bajan el valor de tu propiedad.\n\nCon el sistema BIODEP PLUS 2.0:\n✅ Hasta 5 personas de uso diario y hasta 10 personas en ocupación parcial o estacional.\n✅ Modular: podés sumar equipos BIODEP PLUS 2.0 por cabaña o sector sin planta centralizada.\n✅ Instalación enterrada o sobre nivel del suelo (sin cámara de hormigón).\n✅ Cero olores, admite papel higiénico y +50 años de vida útil en PRFV.\n\n📲 Contanos cuántas unidades tiene tu propiedad y en qué localidad está. Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\nVendedora oficial de BIODEP Argentina\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Cabañas #AlquilerTemporario #InversiónInmobiliaria #Tandil #CostaAtlántica #SinOlores"
+    },
+    {
+      "id": "H19",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Dudas",
+      "scheduled_at": "2026-12-23T19:00:00-03:00",
+      "images": [
+        "media/stories/H19-23-12-duda-papel/H19-23-12-duda-papel.jpg"
+      ]
+    },
+    {
+      "id": "M18",
+      "type": "post",
+      "formato": "placa",
+      "eje": "Institucional · Fiestas",
+      "scheduled_at": "2026-12-24T11:00:00-03:00",
+      "images": [
+        "media/posts/M18-24-12-feliz-navidad/01-navidad.jpg"
+      ],
+      "caption": "¡Feliz Navidad para todos! 🎄✨\n\nA clientes, colegas, familias y amigos que confiaron en nosotros durante todo el año: gracias por acompañarnos en cada obra, proyecto e instalación.\n\nLes deseamos una noche llena de paz, encuentro y alegría.\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#FelizNavidad #Navidad2026 #MartaDeRicoIngeniería #Tandil #CostaAtlántica #Gracias"
+    },
+    {
+      "id": "H20",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Institucional · Fiestas",
+      "scheduled_at": "2026-12-24T18:30:00-03:00",
+      "images": [
+        "media/stories/H20-24-12-navidad-story/H20-24-12-navidad-story.jpg"
+      ]
+    },
+    {
+      "id": "H21",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Dudas",
+      "scheduled_at": "2026-12-25T19:30:00-03:00",
+      "images": [
+        "media/stories/H21-25-12-duda-personas/H21-25-12-duda-personas.jpg"
+      ]
+    },
+    {
+      "id": "M19",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Obra Real · Civil",
+      "scheduled_at": "2026-12-26T11:30:00-03:00",
+      "images": [
+        "media/posts/M19-26-12-obra-refuerzo-bases/01-portada.jpg",
+        "media/posts/M19-26-12-obra-refuerzo-bases/02-etapa-1.jpg",
+        "media/posts/M19-26-12-obra-refuerzo-bases/03-etapa-2.jpg",
+        "media/posts/M19-26-12-obra-refuerzo-bases/04-etapa-3.jpg",
+        "media/posts/M19-26-12-obra-refuerzo-bases/05-obra-terminada.jpg",
+        "media/posts/M19-26-12-obra-refuerzo-bases/06-cierre-cta.jpg"
+      ],
+      "caption": "Refuerzo de bases de columnas en vivienda — Ingeniería estructural aplicada en obra real. 🏗️📐\n\nCuando una casa existente necesita mejorar sus fundaciones o recibir mayor carga, el trabajo se hace con cálculo, orden por etapas y control en terreno:\n✔️ Excavación y relevamiento bajo estructura existente.\n✔️ Armaduras adicionales en hierro y encofrado de nuevas bases y tabiques.\n✔️ Hormigonado con hormigón elaborado, malla y ejecución de playón exterior.\n\n📲 ¿Estás por ampliar tu vivienda o querés revisar columnas y bases antes de seguir construyendo? Contanos tu caso por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#MartaDeRicoIngeniería #IngenieríaCivil #Estructuras #RefuerzoEstructural #BasesYColumnas #HormigónArmado #Tandil #ObraReal"
+    },
+    {
+      "id": "H22",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Costa/Tandil",
+      "scheduled_at": "2026-12-27T19:00:00-03:00",
+      "images": [
+        "media/stories/H22-27-12-biodep-instalacion/H22-27-12-biodep-instalacion.jpg"
+      ]
+    },
+    {
+      "id": "M20",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP 25-40",
+      "scheduled_at": "2026-12-28T18:30:00-03:00",
+      "images": [
+        "media/posts/M20-28-12-biodep-riego-ozono/01-portada.jpg",
+        "media/posts/M20-28-12-biodep-riego-ozono/02-sin-cloro-ozono.jpg",
+        "media/posts/M20-28-12-biodep-riego-ozono/03-incluye-bomba.jpg",
+        "media/posts/M20-28-12-biodep-riego-ozono/04-cuida-la-napa.jpg",
+        "media/posts/M20-28-12-biodep-riego-ozono/05-cierre-cta.jpg"
+      ],
+      "caption": "¿Sabías que con el BIODEP PLUS 2.0 podés regar tu jardín con el 100% del agua tratada? 🌱💧\n\nEl sistema termina su ciclo con desinfección ecológica por ozono (O₃), sin cloro ni químicos que arruinen las raíces ni contaminen la napa.\n\n✅ Recupera el 100% del agua residual doméstica.\n✅ Incluye bomba sumergible para riego directo por goteo (solo 500 w/día).\n✅ Lodos mínimos estabilizados, reutilizables como fertilizante.\n\n📲 Contanos en qué localidad está tu casa y cómo querés aprovechar el agua tratada. Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\nVendedora oficial de BIODEP Argentina\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #RiegoPorGoteo #Ozono #EconomíaCircular #PrimeraCasa #Sustentabilidad"
+    },
+    {
+      "id": "H23",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Reutilización · Pedir ayuda",
+      "scheduled_at": "2026-12-29T12:30:00-03:00",
+      "images": [
+        "media/stories/H23-29-12-reutil-bases-ayuda/H23-29-12-reutil-bases-ayuda.jpg"
+      ]
+    },
+    {
+      "id": "M21",
+      "type": "post",
+      "formato": "placa",
+      "eje": "Reutilización · Pedir ayuda",
+      "scheduled_at": "2026-12-30T19:00:00-03:00",
+      "images": [
+        "media/posts/M21-30-12-reutil-pedir-ayuda/01-placa.jpg"
+      ],
+      "caption": "Arrancar una obra, refacción o instalación sanitaria sin asesoramiento técnico previo suele costar el doble sobre la marcha. 📐👷‍♀️\n\nSi tenés un proyecto en carpeta o necesitás ayuda para evaluar tu casa, campo o cabaña en 2027:\n✔️ Revisamos el terreno y la estructura existente.\n✔️ Armamos cómputo de materiales y presupuesto claro.\n✔️ Conducimos la obra en terreno de principio a fin.\n\n📲 Escribinos por mensaje directo o al WhatsApp en la bio (249 449-8481) y coordinamos una charla.\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#MartaDeRicoIngeniería #IngenieríaCivil #DirecciónDeObra #ProyectoYPresupuesto #Tandil #ObraReal"
+    },
+    {
+      "id": "M22",
+      "type": "post",
+      "formato": "placa",
+      "eje": "Institucional · Fiestas",
+      "scheduled_at": "2026-12-31T11:00:00-03:00",
+      "images": [
+        "media/posts/M22-31-12-feliz-anio-nuevo/01-anio-nuevo.jpg"
+      ],
+      "caption": "¡Feliz Año Nuevo 2027 para todos! 🥂✨\n\nGracias por habernos elegido en cada vivienda, refacción, proyecto civil e instalación durante todo 2026. Que 2027 llegue con salud, proyectos concretados y mucho crecimiento.\n\n¡Brindamos por un gran año juntos!\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#FelizAñoNuevo #AñoNuevo2027 #MartaDeRicoIngeniería #Tandil #CostaAtlántica #Proyectos2027"
+    },
+    {
+      "id": "H24",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Institucional · Fiestas",
+      "scheduled_at": "2026-12-31T18:30:00-03:00",
+      "images": [
+        "media/stories/H24-31-12-anio-nuevo-story/H24-31-12-anio-nuevo-story.jpg"
+      ]
+    },
+    {
+      "id": "H25",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP PLUS 2.0",
+      "scheduled_at": "2027-01-01T19:30:00-03:00",
+      "images": [
+        "media/stories/H25-01-01-biodep-consumo/H25-01-01-biodep-consumo.jpg"
+      ]
+    },
+    {
+      "id": "M23",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Obra Real · Civil",
+      "scheduled_at": "2027-01-02T11:00:00-03:00",
+      "images": [
+        "media/posts/M23-02-01-obra-colegio-ingenieros/01-portada.jpg",
+        "media/posts/M23-02-01-obra-colegio-ingenieros/02-etapa-1.jpg",
+        "media/posts/M23-02-01-obra-colegio-ingenieros/03-etapa-2.jpg",
+        "media/posts/M23-02-01-obra-colegio-ingenieros/04-etapa-3.jpg",
+        "media/posts/M23-02-01-obra-colegio-ingenieros/05-obra-terminada.jpg",
+        "media/posts/M23-02-01-obra-colegio-ingenieros/06-cierre-cta.jpg"
+      ],
+      "caption": "Sede Colegio de Ingenieros — Puesta en valor integral por dentro y por fuera. 🏛️📐\n\nCompartimos el paso a paso de esta obra institucional:\n✔️ Trabajo en altura con andamios para reparar revoques y frente.\n✔️ Impermeabilización completa de patio, contrafrente y medianeras.\n✔️ Renovación interior de salón, oficinas y sanitarios.\n\n📲 ¿Necesitás refaccionar o poner en valor un local, estudio u oficina en Tandil o la zona? Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#MartaDeRicoIngeniería #IngenieríaCivil #ColegioDeIngenieros #PuestaEnValor #RefacciónComercial #Tandil #ObraReal"
+    },
+    {
+      "id": "H26",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP 40-70",
+      "scheduled_at": "2027-01-03T19:00:00-03:00",
+      "images": [
+        "media/stories/H26-03-01-biodep-cabanas-modular/H26-03-01-biodep-cabanas-modular.jpg"
+      ]
+    },
+    {
+      "id": "M24",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP Dudas",
+      "scheduled_at": "2027-01-04T18:30:00-03:00",
+      "images": [
+        "media/posts/M24-04-01-biodep-5-dudas/01-portada.jpg",
+        "media/posts/M24-04-01-biodep-5-dudas/02-pozo-vs-biodep.jpg",
+        "media/posts/M24-04-01-biodep-5-dudas/03-espacio-y-luz.jpg",
+        "media/posts/M24-04-01-biodep-5-dudas/04-mantenimiento-vida-util.jpg",
+        "media/posts/M24-04-01-biodep-5-dudas/05-cierre-cta.jpg"
+      ],
+      "caption": "5 preguntas reales que nos hacen todos antes de instalar un sistema cloacal sin red: 🔍💧\n\n1️⃣ ¿Cuántas personas soporta el BIODEP PLUS 2.0? Hasta 5 diarias (1,3 m³/día) y hasta 10 en uso estacional.\n2️⃣ ¿Admite papel higiénico, ducha y lavarropas? Sí, todo entra al mismo equipo.\n3️⃣ ¿Mide mucho? Solo 2,40 m × Ø 1,10 m.\n4️⃣ ¿Consume mucha luz? Aire 45 w/h, Ozono 55 w/h, Riego 500 w/día.\n5️⃣ ¿Se vacía seguido? Purga manual mínima cada 1 a 2 años, con +50 años de vida útil en PRFV.\n\n📲 Contanos tu duda o dónde está tu terreno. Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\nVendedora oficial de BIODEP Argentina\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #DudasFrecuentes #SinCloacas #Biodigestor #Tandil #CostaAtlántica"
+    },
+    {
+      "id": "H27",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Dudas",
+      "scheduled_at": "2027-01-05T12:30:00-03:00",
+      "images": [
+        "media/stories/H27-05-01-biodep-purga/H27-05-01-biodep-purga.jpg"
+      ]
+    },
+    {
+      "id": "M25",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Obra Real · Civil",
+      "scheduled_at": "2027-01-06T19:00:00-03:00",
+      "images": [
+        "media/posts/M25-06-01-obra-solarium-barker/01-portada.jpg",
+        "media/posts/M25-06-01-obra-solarium-barker/02-etapa-1.jpg",
+        "media/posts/M25-06-01-obra-solarium-barker/03-etapa-2.jpg",
+        "media/posts/M25-06-01-obra-solarium-barker/04-etapa-3.jpg",
+        "media/posts/M25-06-01-obra-solarium-barker/05-obra-terminada.jpg",
+        "media/posts/M25-06-01-obra-solarium-barker/06-cierre-cta.jpg"
+      ],
+      "caption": "Solarium en Estancia Santa Teresita (Barker) — Ingeniería civil, hidráulica y piedra en las sierras. ⛰️🏗️\n\nMirá la evolución completa de esta obra en terreno serrano:\n✔️ Movimiento de suelos y replanteo con nivel óptico.\n✔️ Mampostería curva perimetral, escalinatas y sala de máquinas impermeabilizada.\n✔️ Revestimiento en piedra natural e instalación hidráulica completa.\n\n📲 ¿Tenés una obra en estancia, campo o complejo turístico en la zona? Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#MartaDeRicoIngeniería #IngenieríaCivil #Barker #Tandil #ObrasEnSierras #Solarium #PiedraNatural #ObraHidráulica"
+    },
+    {
+      "id": "H28",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Reutilización · Pedir ayuda",
+      "scheduled_at": "2027-01-07T12:30:00-03:00",
+      "images": [
+        "media/stories/H28-07-01-reutil-colegio-ayuda/H28-07-01-reutil-colegio-ayuda.jpg"
+      ]
+    },
+    {
+      "id": "M26",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP 40-70",
+      "scheduled_at": "2027-01-08T18:30:00-03:00",
+      "images": [
+        "media/posts/M26-08-01-biodep-valoriza-propiedad/01-portada.jpg",
+        "media/posts/M26-08-01-biodep-valoriza-propiedad/02-costo-oculto-pozo.jpg",
+        "media/posts/M26-08-01-biodep-valoriza-propiedad/03-instalacion-en-tu-terreno.jpg",
+        "media/posts/M26-08-01-biodep-valoriza-propiedad/04-respaldo-ingenieria.jpg",
+        "media/posts/M26-08-01-biodep-valoriza-propiedad/05-cierre-cta.jpg"
+      ],
+      "caption": "Si tenés una casa de alquiler, cabañas o pensás en el valor futuro de tu propiedad, el saneamiento hace la diferencia. 🏡📈\n\nEn terrenos con roca (Tandil) o arena con napa alta (Costa Atlántica), un pozo ciego saturado genera olores, gastos de camión atmosférico y malas reseñas.\n\nCon BIODEP PLUS 2.0:\n✅ Instalación rápida enterrada o sobre nivel del suelo, sin cámara de hormigón.\n✅ Capacidad de hasta 5 personas diarias y hasta 10 en uso estacional.\n✅ Asesoramiento de ingeniería civil para evaluar cotas y terrenos antes de instalar.\n\n📲 Contanos en qué localidad está tu propiedad y te asesoramos. WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\nVendedora oficial de BIODEP Argentina\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #Alquileres #Cabañas #Tandil #CostaAtlántica #Inversión"
+    },
+    {
+      "id": "H29",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP 25-40",
+      "scheduled_at": "2027-01-09T12:00:00-03:00",
+      "images": [
+        "media/stories/H29-09-01-biodep-medidas/H29-09-01-biodep-medidas.jpg"
+      ]
+    },
+    {
+      "id": "M27",
+      "type": "post",
+      "formato": "placa",
+      "eje": "Reutilización · Pedir ayuda",
+      "scheduled_at": "2027-01-10T19:30:00-03:00",
+      "images": [
+        "media/posts/M27-10-01-reutil-ayuda-obra/01-placa.jpg"
+      ],
+      "caption": "¿Tenés que arreglar un techo, revisar una humedad o planificar una ampliación y no sabés por dónde empezar? 📐🏡\n\nEn Marta de Rico Ingeniería relevamos tu propiedad en terreno antes de empezar para darte un diagnóstico serio, presupuesto claro y conducción de obra.\n\n✔️ Viviendas, campos, cabañas y locales.\n✔️ Cálculo estructural, proyecto y dirección.\n✔️ Asesoramiento e instalación de BIODEP PLUS 2.0.\n\n📲 Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\n\n#MartaDeRicoIngeniería #IngenieríaCivil #PedirAyuda #RelevamientoTécnico #Tandil #Refacciones #Ampliaciones"
+    },
+    {
+      "id": "H30",
+      "type": "story",
+      "formato": "historia",
+      "eje": "BIODEP Dudas",
+      "scheduled_at": "2027-01-11T18:30:00-03:00",
+      "images": [
+        "media/stories/H30-11-01-biodep-50-anos/H30-11-01-biodep-50-anos.jpg"
+      ]
+    },
+    {
+      "id": "M28",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "BIODEP 25-40 y 40-70",
+      "scheduled_at": "2027-01-12T12:30:00-03:00",
+      "images": [
+        "media/posts/M28-12-01-biodep-anatomia/01-portada.jpg",
+        "media/posts/M28-12-01-biodep-anatomia/02-etapa-1-2.jpg",
+        "media/posts/M28-12-01-biodep-anatomia/03-etapa-3-4.jpg",
+        "media/posts/M28-12-01-biodep-anatomia/04-ficha-resumen.jpg",
+        "media/posts/M28-12-01-biodep-anatomia/05-cierre-cta.jpg"
+      ],
+      "caption": "¿Cómo logra el BIODEP PLUS 2.0 transformar agua cloacal en agua apta para riego sin olor? 💧🔬\n\nEn su interior combina 4 procesos continuos:\n1️⃣ Pretratamiento anaeróbico (retiene sólidos y papel higiénico).\n2️⃣ Depuración aeróbica (aireación continua de 45 w/h, cero olor).\n3️⃣ Sedimentación y recirculación de biomasa.\n4️⃣ Desinfección por ozono O₃ (55 w/h, sin cloro) + bomba de riego integrada.\n\n📲 ¿Querés el BIODEP PLUS 2.0 en tu casa o cabaña? Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\nVendedora oficial de BIODEP Argentina\n\n#MartaDeRicoIngeniería #BiodepArgentina #BiodepPlus20 #TratamientoDeAguas #Ozono #SinCloacas #IngenieríaAmbiental"
+    },
+    {
+      "id": "H31",
+      "type": "story",
+      "formato": "historia",
+      "eje": "Consulta BIODEP 2.0",
+      "scheduled_at": "2027-01-15T18:30:00-03:00",
+      "images": [
+        "media/stories/H31-15-01-consulta-verano/H31-15-01-consulta-verano.jpg"
+      ]
+    },
+    {
+      "id": "M29",
+      "type": "post",
+      "formato": "carrusel",
+      "eje": "Obra Real + BIODEP 2.0",
+      "scheduled_at": "2027-01-17T11:30:00-03:00",
+      "images": [
+        "media/posts/M29-17-01-cierre-integral-2027/01-portada.jpg",
+        "media/posts/M29-17-01-cierre-integral-2027/02-reutil-refacciones.jpg",
+        "media/posts/M29-17-01-cierre-integral-2027/03-reutil-institucional-campo.jpg",
+        "media/posts/M29-17-01-cierre-integral-2027/04-biodep-plus-20.jpg",
+        "media/posts/M29-17-01-cierre-integral-2027/05-cierre-cta.jpg"
+      ],
+      "caption": "¿En qué podemos ayudarte en este 2027? 🏗️🏡💧\n\nYa sea que estés por construir, refaccionar, reforzar la estructura de tu casa o resolver las cloacas sin red con BIODEP PLUS 2.0, acompañamos tu proyecto con ingeniería civil real:\n\n✔️ Obras civiles, refacciones, estancias, locales y cálculo estructural.\n✔️ Venta oficial y asesoramiento de instalación para BIODEP PLUS 2.0 (viviendas y cabañas).\n✔️ Atención en Tandil, Barker, la zona y toda la Costa Atlántica.\n\n📲 Contanos qué necesitás resolver en tu propiedad y empecemos a planificar. Escribinos por DM o al WhatsApp en la bio (249 449-8481).\n\nIng. Marta de Rico · Mat. Prof. N° 52648\nVendedora oficial de BIODEP Argentina\n\n#MartaDeRicoIngeniería #IngenieríaCivil #BiodepArgentina #BiodepPlus20 #ObraReal #Tandil #CostaAtlántica #Proyectos2027"
+    }
+  ]
 }

@@ -3,16 +3,6 @@ name: Publicar contenido programado (IG + FB)
 on:
   schedule:
     # Despierta ~25 min antes de cada fecha/hora exacta y espera en el servidor hasta la hora exacta
-    - cron: "5 21 20 11 *"  # H01 (story) -> 20/11 18:30 ART
-    - cron: "35 13 21 11 *"  # M02 (post) -> 21/11 11:00 ART
-    - cron: "35 22 22 11 *"  # H02 (story) -> 22/11 20:00 ART
-    - cron: "5 15 23 11 *"  # M03 (post) -> 23/11 12:30 ART
-    - cron: "5 21 24 11 *"  # H03 (story) -> 24/11 18:30 ART
-    - cron: "5 21 25 11 *"  # M04 (post) -> 25/11 18:30 ART
-    - cron: "5 15 26 11 *"  # H04 (story) -> 26/11 12:30 ART
-    - cron: "5 22 27 11 *"  # H05 (story) -> 27/11 19:30 ART
-    - cron: "5 13 28 11 *"  # M05 (post) -> 28/11 10:30 ART
-    - cron: "35 22 29 11 *"  # H06 (story) -> 29/11 20:00 ART
     - cron: "5 23 30 11 *"  # M06 (post) -> 30/11 20:30 ART
     - cron: "5 21 1 12 *"  # H07 (story) -> 01/12 18:30 ART
     - cron: "35 15 2 12 *"  # M07 (post) -> 02/12 13:00 ART
@@ -32,6 +22,36 @@ on:
     - cron: "5 23 16 12 *"  # M13 (post) -> 16/12 20:30 ART
     - cron: "5 15 17 12 *"  # H16 (story) -> 17/12 12:30 ART
     - cron: "5 21 17 12 *"  # M14 (post) -> 17/12 18:30 ART
+    - cron: "35 21 18 12 *"  # M15 (post) -> 18/12 19:00 ART
+    - cron: "5 15 19 12 *"  # H17 (story) -> 19/12 12:30 ART
+    - cron: "35 13 20 12 *"  # M16 (post) -> 20/12 11:00 ART
+    - cron: "5 21 21 12 *"  # H18 (story) -> 21/12 18:30 ART
+    - cron: "5 15 22 12 *"  # M17 (post) -> 22/12 12:30 ART
+    - cron: "35 21 23 12 *"  # H19 (story) -> 23/12 19:00 ART
+    - cron: "35 13 24 12 *"  # M18 (post) -> 24/12 11:00 ART
+    - cron: "5 21 24 12 *"  # H20 (story) -> 24/12 18:30 ART
+    - cron: "5 22 25 12 *"  # H21 (story) -> 25/12 19:30 ART
+    - cron: "5 14 26 12 *"  # M19 (post) -> 26/12 11:30 ART
+    - cron: "35 21 27 12 *"  # H22 (story) -> 27/12 19:00 ART
+    - cron: "5 21 28 12 *"  # M20 (post) -> 28/12 18:30 ART
+    - cron: "5 15 29 12 *"  # H23 (story) -> 29/12 12:30 ART
+    - cron: "35 21 30 12 *"  # M21 (post) -> 30/12 19:00 ART
+    - cron: "35 13 31 12 *"  # M22 (post) -> 31/12 11:00 ART
+    - cron: "5 21 31 12 *"  # H24 (story) -> 31/12 18:30 ART
+    - cron: "5 22 1 1 *"  # H25 (story) -> 01/01 19:30 ART
+    - cron: "35 13 2 1 *"  # M23 (post) -> 02/01 11:00 ART
+    - cron: "35 21 3 1 *"  # H26 (story) -> 03/01 19:00 ART
+    - cron: "5 21 4 1 *"  # M24 (post) -> 04/01 18:30 ART
+    - cron: "5 15 5 1 *"  # H27 (story) -> 05/01 12:30 ART
+    - cron: "35 21 6 1 *"  # M25 (post) -> 06/01 19:00 ART
+    - cron: "5 15 7 1 *"  # H28 (story) -> 07/01 12:30 ART
+    - cron: "5 21 8 1 *"  # M26 (post) -> 08/01 18:30 ART
+    - cron: "35 14 9 1 *"  # H29 (story) -> 09/01 12:00 ART
+    - cron: "5 22 10 1 *"  # M27 (post) -> 10/01 19:30 ART
+    - cron: "5 21 11 1 *"  # H30 (story) -> 11/01 18:30 ART
+    - cron: "5 15 12 1 *"  # M28 (post) -> 12/01 12:30 ART
+    - cron: "5 21 15 1 *"  # H31 (story) -> 15/01 18:30 ART
+    - cron: "5 14 17 1 *"  # M29 (post) -> 17/01 11:30 ART
     - cron: "17 1 * * *"  # Respaldo diario 22:17 ART por si GitHub atraso algun turno
   workflow_dispatch:
     inputs:
